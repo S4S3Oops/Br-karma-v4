@@ -1,0 +1,8 @@
+defaultConfig {
+    applicationId "com.prsocial.webview.v3"
+    minSdk 24
+    targetSdk 35
+    versionCode 3
+    versionName "3.0"
+    resValue "string", "app_name", "BR KARMAv3"
+}
